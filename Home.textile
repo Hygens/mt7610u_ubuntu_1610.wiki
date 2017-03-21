@@ -1,4 +1,4 @@
-nstalling UsbStick Adapter TPLINK T2UH AC600 on:
+Installing UsbStick Adapter TPLINK T2UH AC600 on:
 Linux Mint 18(Kernel 4.4.0-43-generic) or 
 Ubuntu 16.10(Kernel 4.8.0-41-generic) 
 ########################################################################
